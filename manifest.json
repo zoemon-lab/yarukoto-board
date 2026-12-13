@@ -1,0 +1,27 @@
+{
+  "name": "ヤルコトボード｜宿題・提出物・テスト勉強",
+  "short_name": "ヤルコトボード",
+  "description": "宿題・提出物・持ち物・テスト勉強をしめ切りつきで管理。テストの日から逆算して勉強の予定を自動で作り、くり返しの宿題や先生からの課題リンクにも対応。",
+  "id": "/yarukoto-board/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
